@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GERIAH - O Hub da Maturidade</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        h1, h2, h3 {
+            font-family: 'Playfair Display', serif;
+        }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-800">
+
+    <!-- Cabeçalho e Menu de Navegação -->
+    <header class="bg-white/80 backdrop-blur-lg fixed top-0 left-0 right-0 z-50 shadow-sm">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="#" class="text-2xl font-bold text-gray-900 tracking-wider">GERIAH</a>
+            
+            <!-- Menu para Desktop -->
+            <nav class="hidden md:flex space-x-8">
+                <a href="#saude" class="text-gray-600 hover:text-teal-600 transition-colors">Saúde & Bem-Estar</a>
+                <a href="#relacionamentos" class="text-gray-600 hover:text-teal-600 transition-colors">Relacionamentos</a>
+                <a href="#carreira" class="text-gray-600 hover:text-teal-600 transition-colors">Vida Profissional</a>
+                <a href="#desenvolvimento" class="text-gray-600 hover:text-teal-600 transition-colors">Desenvolvimento</a>
+            </nav>
+
+            <a href="#contato" class="hidden md:inline-block bg-teal-600 text-white font-semibold px-5 py-2 rounded-lg hover:bg-teal-700 transition-colors">Junte-se a Nós</a>
+
+            <!-- Botão do Menu Mobile -->
+            <button id="menu-btn" class="md:hidden focus:outline-none">
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 text-gray-800" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7" />
+                </svg>
+            </button>
+        </div>
+        <!-- Menu Mobile -->
+        <div id="mobile-menu" class="hidden md:hidden">
+            <a href="#saude" class="block py-2 px-6 text-sm text-gray-700 hover:bg-teal-50">Saúde & Bem-Estar</a>
+            <a href="#relacionamentos" class="block py-2 px-6 text-sm text-gray-700 hover:bg-teal-50">Relacionamentos</a>
+            <a href="#carreira" class="block py-2 px-6 text-sm text-gray-700 hover:bg-teal-50">Vida Profissional</a>
+            <a href="#desenvolvimento" class="block py-2 px-6 text-sm text-gray-700 hover:bg-teal-50">Desenvolvimento</a>
+            <div class="px-6 py-4">
+                 <a href="#contato" class="w-full text-center bg-teal-600 text-white font-semibold px-5 py-2 rounded-lg hover:bg-teal-700 transition-colors">Junte-se a Nós</a>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Seção 1: ATENÇÃO (Hero) -->
+        <section class="relative h-screen flex items-center justify-center text-white pt-16">
+            <div class="absolute inset-0 bg-black opacity-50 z-10"></div>
+            <img src="https://images.unsplash.com/photo-1620403724398-3388c34f71a0?q=80&w=1920&auto=format&fit=crop" 
+                 onerror="this.onerror=null;this.src='https://placehold.co/1920x1080/cccccc/333333?text=Erro+ao+carregar+imagem';"
+                 alt="Casal maduro sorrindo junto ao ar livre, representando uma vida feliz e conectada." 
+                 class="absolute inset-0 w-full h-full object-cover">
+            
+            <div class="relative z-20 text-center px-4">
+                <h1 class="text-4xl md:text-6xl lg:text-7xl font-bold mb-4 leading-tight">A Maturidade é a Sua Maior Conquista.</h1>
+                <p class="text-lg md:text-2xl max-w-3xl mx-auto">Viva-a plenamente. GERIAH é o seu espaço para uma vida relevante, saudável e conectada.</p>
+                <a href="#pilares" class="mt-8 inline-block bg-teal-600 text-white font-bold px-8 py-4 rounded-lg text-lg hover:bg-teal-700 transition-transform hover:scale-105">
+                    Explore o Hub
+                </a>
+            </div>
+        </section>
+
+        <!-- Seção 2: INTERESSE (Pilares) -->
+        <section id="pilares" class="py-20 bg-white">
+            <div class="container mx-auto px-6 text-center">
+                <h2 class="text-4xl font-bold text-gray-800 mb-4">Um Hub Completo para a Sua Jornada</h2>
+                <p class="text-lg text-gray-600 max-w-2xl mx-auto mb-12">No GERIAH, você encontra conteúdo, conexões e ferramentas para prosperar em todas as áreas da sua vida.</p>
+                
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                    <!-- Card Saúde & Bem-Estar -->
+                    <div id="saude" class="bg-gray-50 p-8 rounded-xl shadow-lg transform hover:-translate-y-2 transition-transform duration-300">
+                        <div class="bg-teal-100 text-teal-600 rounded-full h-16 w-16 flex items-center justify-center mx-auto mb-6">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z" /></svg>
+                        </div>
+                        <h3 class="text-2xl font-bold mb-3">Saúde & Bem-Estar</h3>
+                        <p class="text-gray-600">Navegue pelo climatério com confiança. Encontre guias sobre atividade física, nutrição balanceada e saúde mental.</p>
+                    </div>
+
+                    <!-- Card Relacionamentos -->
+                    <div id="relacionamentos" class="bg-gray-50 p-8 rounded-xl shadow-lg transform hover:-translate-y-2 transition-transform duration-300">
+                        <div class="bg-indigo-100 text-indigo-600 rounded-full h-16 w-16 flex items-center justify-center mx-auto mb-6">
+                           <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z" /></svg>
+                        </div>
+                        <h3 class="text-2xl font-bold mb-3">Relacionamentos</h3>
+                        <p class="text-gray-600">Aprofunde laços, melhore a comunicação e crie novas conexões sociais com pessoas que compartilham seus interesses.</p>
+                    </div>
+
+                    <!-- Card Vida Profissional -->
+                    <div id="carreira" class="bg-gray-50 p-8 rounded-xl shadow-lg transform hover:-translate-y-2 transition-transform duration-300">
+                        <div class="bg-amber-100 text-amber-600 rounded-full h-16 w-16 flex items-center justify-center mx-auto mb-6">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 13.255A23.931 23.931 0 0112 15c-3.183 0-6.22-.62-9-1.745M16 6V4a2 2 0 00-2-2h-4a2 2 0 00-2 2v2m4 6h.01M5 20h14a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" /></svg>
+                        </div>
+                        <h3 class="text-2xl font-bold mb-3">Vida Profissional</h3>
+                        <p class="text-gray-600">Descubra como os sintomas do climatério impactam a carreira e encontre soluções para um trabalho mais inclusivo.</p>
+                    </div>
+
+                    <!-- Card Desenvolvimento -->
+                    <div id="desenvolvimento" class="bg-gray-50 p-8 rounded-xl shadow-lg transform hover:-translate-y-2 transition-transform duration-300">
+                        <div class="bg-rose-100 text-rose-600 rounded-full h-16 w-16 flex items-center justify-center mx-auto mb-6">
+                           <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z" /></svg>
+                        </div>
+                        <h3 class="text-2xl font-bold mb-3">Desenvolvimento</h3>
+                        <p class="text-gray-600">Mantenha-se relevante com aprendizado tecnológico, cultive uma mentalidade positiva e explore sua autoexpressão.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Seção 2.5: TÓPICOS -->
+        <section id="topicos" class="py-20 bg-gray-50">
+            <div class="container mx-auto px-6">
+                <div class="text-center mb-12">
+                    <h2 class="text-4xl font-bold text-gray-800 mb-4">Explore Nossos Tópicos em Detalhe</h2>
+                    <p class="text-lg text-gray-600 max-w-3xl mx-auto">Mergulhe nos assuntos que mais importam para você nesta fase da vida, com conteúdo prático e relevante.</p>
+                </div>
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <div class="bg-white p-6 rounded-lg shadow-md hover:shadow-xl transition-shadow duration-300">
+                        <h3 class="text-xl font-bold text-teal-700 mb-2">Aprendizado e Atualização Tecnológica</h3>
+                        <p class="text-gray-600">Mantenha-se competitivo e relevante, otimizando processos com as ferramentas certas para aumentar sua produtividade.</p>
+                    </div>
+                    <div class="bg-white p-6 rounded-lg shadow-md hover:shadow-xl transition-shadow duration-300">
+                        <h3 class="text-xl font-bold text-teal-700 mb-2">Atividade Física</h3>
+                        <p class="text-gray-600">Práticas essenciais para manter a força, a saúde cardiovascular e o equilíbrio hormonal durante a menopausa.</p>
+                    </div>
+                    <div class="bg-white p-6 rounded-lg shadow-md hover:shadow-xl transition-shadow duration-300">
+                        <h3 class="text-xl font-bold text-teal-700 mb-2">Conexões Sociais</h3>
+                        <p class="text-gray-600">Estratégias para construir e manter redes de relacionamento, combatendo a solidão e o isolamento.</p>
+                    </div>
+                    <div class="bg-white p-6 rounded-lg shadow-md hover:shadow-xl transition-shadow duration-300">
+                        <h3 class="text-xl font-bold text-teal-700 mb-2">Cuidados com a Saúde (Climatério/Menopausa)</h3>
+                        <p class="text-gray-600">Abordagem ampla para o manejo de sintomas como ondas de calor, insônia e alterações de humor.</p>
+                    </div>
+                    <div class="bg-white p-6 rounded-lg shadow-md hover:shadow-xl transition-shadow duration-300">
+                        <h3 class="text-xl font-bold text-teal-700 mb-2">Estilo e Autoexpressão</h3>
+                        <p class="text-gray-600">Explore como a moda e os cuidados pessoais podem refletir sua identidade e autoconfiança na maturidade.</p>
+                    </div>
+                    <div class="bg-white p-6 rounded-lg shadow-md hover:shadow-xl transition-shadow duration-300">
+                        <h3 class="text-xl font-bold text-teal-700 mb-2">Gestão do Estresse</h3>
+                        <p class="text-gray-600">Técnicas para gerenciar o estresse nos âmbitos pessoal e profissional, agravado ou não pelos desafios da maturidade.</p>
+                    </div>
+                    <div class="bg-white p-6 rounded-lg shadow-md hover:shadow-xl transition-shadow duration-300">
+                        <h3 class="text-xl font-bold text-teal-700 mb-2">Menopausa e Relacionamentos</h3>
+                        <p class="text-gray-600">Entenda o impacto na dinâmica do casal e encontre estratégias para manter a conexão, a intimidade e o afeto.</p>
+                    </div>
+                    <div class="bg-white p-6 rounded-lg shadow-md hover:shadow-xl transition-shadow duration-300">
+                        <h3 class="text-xl font-bold text-teal-700 mb-2">Menopausa e Vida Profissional</h3>
+                        <p class="text-gray-600">Adaptações no ambiente de trabalho para lidar com sintomas como falta de concentração e irritabilidade.</p>
+                    </div>
+                    <div class="bg-white p-6 rounded-lg shadow-md hover:shadow-xl transition-shadow duration-300">
+                        <h3 class="text-xl font-bold text-teal-700 mb-2">Mentalidade e Desenvolvimento Pessoal</h3>
+                        <p class="text-gray-600">Processo de revisão de vida, elaboração de novos projetos e manutenção de uma atitude positiva perante os ciclos.</p>
+                    </div>
+                    <div class="bg-white p-6 rounded-lg shadow-md hover:shadow-xl transition-shadow duration-300">
+                        <h3 class="text-xl font-bold text-teal-700 mb-2">Nutrição e Alimentação Saudável</h3>
+                        <p class="text-gray-600">Orientações para uma dieta balanceada e adaptada às mudanças metabólicas, melhorando a saúde geral.</p>
+                    </div>
+                    <div class="bg-white p-6 rounded-lg shadow-md hover:shadow-xl transition-shadow duration-300">
+                        <h3 class="text-xl font-bold text-teal-700 mb-2">Qualidade de Vida no Relacionamento</h3>
+                        <p class="text-gray-600">Cultive relações duradouras, baseadas em comunicação, respeito, paciência e apoio mútuo.</p>
+                    </div>
+                    <div class="bg-white p-6 rounded-lg shadow-md hover:shadow-xl transition-shadow duration-300">
+                        <h3 class="text-xl font-bold text-teal-700 mb-2">Saúde Mental e Emocional</h3>
+                        <p class="text-gray-600">Enfrente desafios como depressão e ansiedade, buscando propósito e bem-estar durante a maturidade.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Seção 3: DESEJO (Conexão e Depoimentos) -->
+        <section class="py-20 bg-white">
+            <div class="container mx-auto px-6 flex flex-col md:flex-row items-center gap-12">
+                <div class="md:w-1/2">
+                    <img src="https://images.unsplash.com/photo-1608682563197-05c256a29e71?q=80&w=800&auto=format&fit=crop" 
+                         onerror="this.onerror=null;this.src='https://placehold.co/800x800/cccccc/333333?text=Erro+ao+carregar+imagem';"
+                         alt="Mulher madura e estilosa sorrindo com confiança." 
+                         class="rounded-xl shadow-2xl w-full">
+                </div>
+                <div class="md:w-1/2">
+                    <h2 class="text-4xl font-bold text-gray-800 mb-6">Redescubra Seu Potencial. Reconecte-se com Sua Essência.</h2>
+                    <p class="text-lg text-gray-600 mb-6">O GERIAH não é apenas sobre informação. É sobre transformação. É sobre entender que as mudanças e os ciclos da vida não são um fim, mas um poderoso recomeço.</p>
+                    <ul class="space-y-4 text-gray-700">
+                        <li class="flex items-start">
+                            <svg class="h-6 w-6 text-teal-500 mr-3 flex-shrink-0 mt-1" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" /></svg>
+                            <span><strong class="font-semibold">Para Ela:</strong> Um espaço seguro para falar sobre menopausa, equilibrar hormônios e redescobrir sua autoconfiança.</span>
+                        </li>
+                        <li class="flex items-start">
+                            <svg class="h-6 w-6 text-teal-500 mr-3 flex-shrink-0 mt-1" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" /></svg>
+                            <span><strong class="font-semibold">Para Ele:</strong> Compreenda as mudanças, melhore a comunicação e fortaleça a intimidade do casal.</span>
+                        </li>
+                        <li class="flex items-start">
+                            <svg class="h-6 w-6 text-teal-500 mr-3 flex-shrink-0 mt-1" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" /></svg>
+                            <span><strong class="font-semibold">Para Todos:</strong> Mantenha a mente afiada, o corpo forte e o espírito conectado com uma comunidade que entende e celebra a jornada.</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="container mx-auto px-6 mt-20">
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                    <div class="bg-white p-8 rounded-lg shadow-md border-l-4 border-teal-500">
+                        <p class="text-gray-600 italic">"Depois de entrar para o GERIAH, percebi que não estava sozinha. As dicas sobre como lidar com os sintomas do climatério no trabalho mudaram meu dia a dia."</p>
+                        <p class="mt-4 font-bold text-gray-800">— Ana C., 52 anos, Gestora de Projetos</p>
+                    </div>
+                    <div class="bg-white p-8 rounded-lg shadow-md border-l-4 border-indigo-500">
+                        <p class="text-gray-600 italic">"Eu e minha esposa aprendemos a conversar sobre a menopausa de uma forma que nunca tínhamos feito. Nossa conexão se aprofundou muito."</p>
+                        <p class="mt-4 font-bold text-gray-800">— Marcos R., 58 anos, Engenheiro</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Seção 4: AÇÃO (Formulário) -->
+        <section id="contato" class="py-20 bg-teal-700 text-white">
+            <div class="container mx-auto px-6 text-center">
+                <h2 class="text-4xl font-bold mb-4">Personalize Sua Experiência GERIAH</h2>
+                <p class="text-lg text-teal-100 max-w-2xl mx-auto mb-8">Selecione seus interesses para receber conteúdo relevante, convites e novidades pensados especialmente para você.</p>
+                <button id="open-modal-btn" type="button" class="bg-amber-500 text-gray-900 font-bold px-8 py-4 rounded-lg hover:bg-amber-400 transition-colors text-lg">
+                    Registrar Meus Interesses
+                </button>
+            </div>
+        </section>
+    </main>
+
+    <!-- Rodapé -->
+    <footer class="bg-gray-800 text-white">
+        <div class="container mx-auto px-6 py-10 text-center">
+            <p class="text-2xl font-bold mb-4">GERIAH</p>
+            <div class="flex justify-center space-x-6 mb-6">
+                <!-- Ícones de Redes Sociais -->
+                <a href="#" class="hover:text-teal-400"><svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.85s-.012 3.584-.07 4.85c-.148 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07s-3.584-.012-4.85-.07c-3.252-.148-4.771-1.691-4.919-4.919-.058-1.265-.069-1.645-.069-4.85s.012-3.584.07-4.85c.148-3.225 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.85-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948s.014 3.667.072 4.947c.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072s3.667-.014 4.947-.072c4.358-.2 6.78-2.618 6.98-6.98.059-1.281.073-1.689.073-4.948s-.014-3.667-.072-4.947c-.2-4.358-2.618-6.78-6.98-6.98-1.281-.058-1.689-.072-4.948-.072zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.162 6.162 6.162 6.162-2.759 6.162-6.162-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4s1.791-4 4-4 4 1.79 4 4-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44 1.441-.645 1.441-1.44-.645-1.44-1.441-1.44z"/></svg></a>
+                <a href="#" class="hover:text-teal-400"><svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="currentColor" viewBox="0 0 24 24"><path d="M22.675 0h-21.35c-.732 0-1.325.593-1.325 1.325v21.351c0 .731.593 1.324 1.325 1.324h11.495v-9.294h-3.128v-3.622h3.128v-2.671c0-3.1 1.893-4.788 4.659-4.788 1.325 0 2.463.099 2.795.143v3.24l-1.918.001c-1.504 0-1.795.715-1.795 1.763v2.313h3.587l-.467 3.622h-3.12v9.293h6.116c.73 0 1.323-.593 1.323-1.325v-21.35c0-.732-.593-1.325-1.325-1.325z"/></svg></a>
+                <a href="#" class="hover:text-teal-400"><svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="currentColor" viewBox="0 0 24 24"><path d="M4.98 3.5c0 1.381-1.11 2.5-2.48 2.5s-2.48-1.119-2.48-2.5c0-1.38 1.11-2.5 2.48-2.5s2.48 1.12 2.48 2.5zm.02 4.5h-5v16h5v-16zm7.982 0h-4.968v16h4.969v-8.399c0-4.67 6.029-5.052 6.029 0v8.399h4.988v-10.131c0-7.88-8.922-7.593-11.018-3.714v-2.155z"/></svg></a>
+            </div>
+            <p class="text-gray-400 text-sm">&copy; 2024 GERIAH. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+    <!-- Modal de Interesses -->
+    <div id="interest-modal" class="hidden fixed inset-0 bg-black bg-opacity-60 z-50 flex justify-center items-center p-4 transition-opacity duration-300">
+        <div id="modal-content" class="bg-white rounded-xl shadow-2xl p-8 max-w-3xl w-full max-h-[90vh] overflow-y-auto transform scale-95 transition-transform duration-300">
+            
+            <!-- Mensagem de Sucesso -->
+            <div id="success-message" class="hidden text-center p-8">
+                <div class="mx-auto bg-teal-100 text-teal-600 rounded-full h-20 w-20 flex items-center justify-center mb-6">
+                    <svg class="h-12 w-12" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+                </div>
+                <h2 class="text-3xl font-bold text-gray-800 mb-2">Obrigado!</h2>
+                <p class="text-gray-600">Seus interesses foram registrados com sucesso. Preparamos um conteúdo especial para você!</p>
+            </div>
+
+            <!-- Formulário de Interesses -->
+            <form id="interest-form">
+                <div class="flex justify-between items-start mb-4">
+                    <h2 class="text-3xl font-bold text-gray-800">Quais assuntos mais te interessam?</h2>
+                    <button type="button" id="close-modal-btn" class="text-gray-400 hover:text-gray-600 text-4xl leading-none">&times;</button>
+                </div>
+                <p class="text-gray-600 mb-6">Selecione seus tópicos de interesse para receber conteúdo personalizado. Primeiro, informe seus dados:</p>
+                
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-8">
+                    <input type="text" placeholder="Seu nome" class="w-full px-4 py-3 rounded-lg bg-gray-100 border-transparent focus:border-teal-500 focus:bg-white focus:ring-0" required>
+                    <input type="email" placeholder="Seu melhor e-mail" class="w-full px-4 py-3 rounded-lg bg-gray-100 border-transparent focus:border-teal-500 focus:bg-white focus:ring-0" required>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-x-8 gap-y-4">
+                    <!-- Lista de Tópicos -->
+                    <label class="flex items-center space-x-3"><input type="checkbox" class="h-5 w-5 rounded border-gray-300 text-teal-600 shadow-sm focus:border-teal-300 focus:ring focus:ring-offset-0 focus:ring-teal-200 focus:ring-opacity-50"> <span class="text-gray-700">Aprendizado e Atualização Tecnológica</span></label>
+                    <label class="flex items-center space-x-3"><input type="checkbox" class="h-5 w-5 rounded border-gray-300 text-teal-600 shadow-sm focus:border-teal-300 focus:ring focus:ring-offset-0 focus:ring-teal-200 focus:ring-opacity-50"> <span class="text-gray-700">Atividade Física</span></label>
+                    <label class="flex items-center space-x-3"><input type="checkbox" class="h-5 w-5 rounded border-gray-300 text-teal-600 shadow-sm focus:border-teal-300 focus:ring focus:ring-offset-0 focus:ring-teal-200 focus:ring-opacity-50"> <span class="text-gray-700">Conexões Sociais</span></label>
+                    <label class="flex items-center space-x-3"><input type="checkbox" class="h-5 w-5 rounded border-gray-300 text-teal-600 shadow-sm focus:border-teal-300 focus:ring focus:ring-offset-0 focus:ring-teal-200 focus:ring-opacity-50"> <span class="text-gray-700">Cuidados com a Saúde (Climatério/Menopausa)</span></label>
+                    <label class="flex items-center space-x-3"><input type="checkbox" class="h-5 w-5 rounded border-gray-300 text-teal-600 shadow-sm focus:border-teal-300 focus:ring focus:ring-offset-0 focus:ring-teal-200 focus:ring-opacity-50"> <span class="text-gray-700">Estilo e Autoexpressão</span></label>
+                    <label class="flex items-center space-x-3"><input type="checkbox" class="h-5 w-5 rounded border-gray-300 text-teal-600 shadow-sm focus:border-teal-300 focus:ring focus:ring-offset-0 focus:ring-teal-200 focus:ring-opacity-50"> <span class="text-gray-700">Gestão do Estresse</span></label>
+                    <label class="flex items-center space-x-3"><input type="checkbox" class="h-5 w-5 rounded border-gray-300 text-teal-600 shadow-sm focus:border-teal-300 focus:ring focus:ring-offset-0 focus:ring-teal-200 focus:ring-opacity-50"> <span class="text-gray-700">Menopausa e Relacionamentos</span></label>
+                    <label class="flex items-center space-x-3"><input type="checkbox" class="h-5 w-5 rounded border-gray-300 text-teal-600 shadow-sm focus:border-teal-300 focus:ring focus:ring-offset-0 focus:ring-teal-200 focus:ring-opacity-50"> <span class="text-gray-700">Menopausa e Vida Profissional</span></label>
+                    <label class="flex items-center space-x-3"><input type="checkbox" class="h-5 w-5 rounded border-gray-300 text-teal-600 shadow-sm focus:border-teal-300 focus:ring focus:ring-offset-0 focus:ring-teal-200 focus:ring-opacity-50"> <span class="text-gray-700">Mentalidade e Desenvolvimento Pessoal</span></label>
+                    <label class="flex items-center space-x-3"><input type="checkbox" class="h-5 w-5 rounded border-gray-300 text-teal-600 shadow-sm focus:border-teal-300 focus:ring focus:ring-offset-0 focus:ring-teal-200 focus:ring-opacity-50"> <span class="text-gray-700">Nutrição e Alimentação Saudável</span></label>
+                    <label class="flex items-center space-x-3"><input type="checkbox" class="h-5 w-5 rounded border-gray-300 text-teal-600 shadow-sm focus:border-teal-300 focus:ring focus:ring-offset-0 focus:ring-teal-200 focus:ring-opacity-50"> <span class="text-gray-700">Qualidade de Vida no Relacionamento</span></label>
+                    <label class="flex items-center space-x-3"><input type="checkbox" class="h-5 w-5 rounded border-gray-300 text-teal-600 shadow-sm focus:border-teal-300 focus:ring focus:ring-offset-0 focus:ring-teal-200 focus:ring-opacity-50"> <span class="text-gray-700">Qualidade de Vida no Trabalho</span></label>
+                    <label class="flex items-center space-x-3"><input type="checkbox" class="h-5 w-5 rounded border-gray-300 text-teal-600 shadow-sm focus:border-teal-300 focus:ring focus:ring-offset-0 focus:ring-teal-200 focus:ring-opacity-50"> <span class="text-gray-700">Saúde Mental e Emocional</span></label>
+                    <label class="flex items-center space-x-3"><input type="checkbox" class="h-5 w-5 rounded border-gray-300 text-teal-600 shadow-sm focus:border-teal-300 focus:ring focus:ring-offset-0 focus:ring-teal-200 focus:ring-opacity-50"> <span class="text-gray-700">Tecnologia e Inovação</span></label>
+                </div>
+
+                <button type="submit" class="mt-8 w-full bg-teal-600 text-white font-bold px-8 py-3 rounded-lg hover:bg-teal-700 transition-colors">
+                    Enviar Meus Interesses
+                </button>
+            </form>
+        </div>
+    </div>
+
+    <script>
+        // Script para o menu mobile
+        const menuBtn = document.getElementById('menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        menuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+        const mobileLinks = document.querySelectorAll('#mobile-menu a');
+        mobileLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+            });
+        });
+
+        // Script para o Modal de Interesses
+        const modal = document.getElementById('interest-modal');
+        const modalContent = document.getElementById('modal-content');
+        const openModalBtn = document.getElementById('open-modal-btn');
+        const closeModalBtn = document.getElementById('close-modal-btn');
+        const interestForm = document.getElementById('interest-form');
+        const successMessage = document.getElementById('success-message');
+
+        const openModal = () => {
+            modal.classList.remove('hidden');
+            setTimeout(() => {
+                modal.classList.add('opacity-100');
+                modalContent.classList.add('scale-100');
+            }, 10);
+        };
+        
+        const closeModal = () => {
+            modalContent.classList.remove('scale-100');
+            modal.classList.remove('opacity-100');
+            setTimeout(() => {
+                modal.classList.add('hidden');
+                // Reseta o formulário para a próxima vez que for aberto
+                interestForm.reset();
+                interestForm.classList.remove('hidden');
+                successMessage.classList.add('hidden');
+            }, 300);
+        };
+
+        openModalBtn.addEventListener('click', openModal);
+        closeModalBtn.addEventListener('click', closeModal);
+
+        // Fecha o modal se clicar fora do conteúdo
+        modal.addEventListener('click', (e) => {
+            if (e.target === modal) {
+                closeModal();
+            }
+        });
+
+        // Lida com o envio do formulário
+        interestForm.addEventListener('submit', (e) => {
+            e.preventDefault();
+            interestForm.classList.add('hidden');
+            successMessage.classList.remove('hidden');
+
+            // Fecha o modal automaticamente após 3 segundos
+            setTimeout(closeModal, 3000);
+        });
+
+    </script>
+
+</body>
+</html>
+
